@@ -177,7 +177,7 @@ const formattedPomoTime = computed(() => {
 })
 
 // Notes Simulator
-const noteText = ref('Meeting notes with Linux team:\n- OpenNotch v0.2.1 released\n- Added Otty the River Otter mascot\n- Verified Wayland wlr-layer-shell protocol\n- Sub-4ms D-Bus latency achieved')
+const noteText = ref('Meeting notes with Linux team:\n- OpenNotch v0.2.2 released\n- Added Otty the River Otter mascot\n- Verified Wayland wlr-layer-shell protocol\n- Sub-4ms D-Bus latency achieved')
 
 const noteStats = computed(() => {
   const words = noteText.value.trim() ? noteText.value.trim().split(/\s+/).length : 0
@@ -186,15 +186,15 @@ const noteStats = computed(() => {
 
 // Clipboard Simulator
 const clipItems = ref([
-  { id: 1, text: 'sudo apt install ./open-notch_0.2.1_amd64.deb', time: '2m ago' },
+  { id: 1, text: 'sudo apt install ./open-notch_0.2.2_amd64.deb', time: '2m ago' },
   { id: 2, text: 'https://github.com/gagan-gv/open-notch', time: '14m ago' },
-  { id: 3, text: 'CARGO_PKG_VERSION=0.2.1', time: '1h ago' }
+  { id: 3, text: 'CARGO_PKG_VERSION=0.2.2', time: '1h ago' }
 ])
 
 // Drop Shelf Simulator
 const dropFiles = ref([
   { id: 1, name: 'otty_mascot_contour.svg', size: '14.2 KB', type: 'vector' },
-  { id: 2, name: 'open-notch_0.2.1_amd64.deb', size: '4.8 MB', type: 'package' },
+  { id: 2, name: 'open-notch_0.2.2_amd64.deb', size: '4.8 MB', type: 'package' },
   { id: 3, name: 'wayland_layer_spec.pdf', size: '320 KB', type: 'document' }
 ])
 
@@ -222,7 +222,7 @@ function simulateUpdateCheck() {
   updateStatus.value = 'checking'
   setTimeout(() => {
     updateStatus.value = 'latest'
-    showToast('OpenNotch v0.2.1 is up to date!')
+    showToast('OpenNotch v0.2.2 is up to date!')
   }, 1200)
 }
 
@@ -359,7 +359,7 @@ function handleMouseMove(e: MouseEvent) {
               OpenNotch
             </span>
             <span class="hidden sm:inline-block px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-cyber-mint/10 text-cyber-mint border border-cyber-mint/30">
-              v0.2.1
+              v0.2.2
             </span>
           </div>
         </a>
@@ -396,7 +396,7 @@ function handleMouseMove(e: MouseEvent) {
           </a>
 
           <a 
-            href="https://github.com/gagan-gv/open-notch/releases/download/v0.2.1/open-notch_0.2.1_amd64.deb" 
+            href="https://github.com/gagan-gv/open-notch/releases/download/v0.2.2/open-notch_0.2.2_amd64.deb" 
             class="px-4 py-2 rounded-xl bg-gradient-to-r from-cyber-mint to-teal-400 text-[#07090E] font-bold text-sm hover:opacity-95 transition-all shadow-glow-mint flex items-center gap-2 active:scale-95"
           >
             <Download class="w-4 h-4" />
@@ -411,7 +411,7 @@ function handleMouseMove(e: MouseEvent) {
       
       <!-- Release Announcement Pill -->
       <a 
-        href="https://github.com/gagan-gv/open-notch/releases/tag/v0.2.1" 
+        href="https://github.com/gagan-gv/open-notch/releases/tag/v0.2.2" 
         target="_blank"
         class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cyber-card/90 border border-white/[0.1] hover:border-cyber-mint/50 text-xs font-medium text-cyber-muted mb-8 transition-all hover:scale-105 shadow-sm group"
       >
@@ -419,7 +419,7 @@ function handleMouseMove(e: MouseEvent) {
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-mint opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2 w-2 bg-cyber-mint"></span>
         </span>
-        <span class="text-white font-semibold">OpenNotch v0.2.1 is out!</span>
+        <span class="text-white font-semibold">OpenNotch v0.2.2 is out!</span>
         <span class="text-cyber-muted group-hover:text-cyber-mint transition-colors">Featuring Otty mascot & In-app updates →</span>
       </a>
 
@@ -462,11 +462,11 @@ function handleMouseMove(e: MouseEvent) {
       <!-- Action Buttons -->
       <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
         <a 
-          href="https://github.com/gagan-gv/open-notch/releases/download/v0.2.1/open-notch_0.2.1_amd64.deb"
+          href="https://github.com/gagan-gv/open-notch/releases/download/v0.2.2/open-notch_0.2.2_amd64.deb"
           class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-cyber-mint to-teal-400 text-[#07090E] font-extrabold text-base hover:opacity-95 transition-all shadow-glow-mint flex items-center gap-2.5 active:scale-95"
         >
           <Download class="w-5 h-5" />
-          <span>Download .deb (v0.2.1)</span>
+          <span>Download .deb (v0.2.2)</span>
         </a>
 
         <a 
@@ -483,10 +483,10 @@ function handleMouseMove(e: MouseEvent) {
         <div class="glass-panel p-2 rounded-2xl flex items-center justify-between font-mono text-xs text-cyber-muted border border-white/[0.1]">
           <div class="flex items-center gap-2 truncate pl-2.5">
             <span class="text-cyber-mint select-none font-bold">$</span>
-            <span class="truncate text-cyber-bright">sudo apt install ./open-notch_0.2.1_amd64.deb</span>
+            <span class="truncate text-cyber-bright">sudo apt install ./open-notch_0.2.2_amd64.deb</span>
           </div>
           <button 
-            @click="copyText('sudo apt install ./open-notch_0.2.1_amd64.deb', 'Debian command copied!')"
+            @click="copyText('sudo apt install ./open-notch_0.2.2_amd64.deb', 'Debian command copied!')"
             class="p-2 rounded-xl hover:bg-white/[0.06] text-cyber-muted hover:text-white transition-colors shrink-0"
             title="Copy command"
           >
@@ -900,7 +900,7 @@ function handleMouseMove(e: MouseEvent) {
                 <div class="flex items-center justify-between p-2.5 rounded-xl bg-cyber-card/60 border border-white/[0.06]">
                   <div>
                     <h5 class="text-xs font-semibold text-white">Software Updates</h5>
-                    <p class="text-[10px] text-cyber-mint font-medium">v0.2.1 • Up to date</p>
+                    <p class="text-[10px] text-cyber-mint font-medium">v0.2.2 • Up to date</p>
                   </div>
                   <button 
                     @click="simulateUpdateCheck"
@@ -1196,17 +1196,17 @@ function handleMouseMove(e: MouseEvent) {
           <p class="text-xs text-cyber-muted">Recommended for Ubuntu, Debian, Pop!_OS, Zorin OS, and Linux Mint.</p>
           <div class="bg-[#05070A] p-4 rounded-2xl border border-white/[0.08] font-mono text-xs text-cyber-bright space-y-2 relative group">
             <button 
-              @click="copyText('wget https://github.com/gagan-gv/open-notch/releases/download/v0.2.1/open-notch_0.2.1_amd64.deb && sudo apt install ./open-notch_0.2.1_amd64.deb', 'Debian install commands copied!')"
+              @click="copyText('wget https://github.com/gagan-gv/open-notch/releases/download/v0.2.2/open-notch_0.2.2_amd64.deb && sudo apt install ./open-notch_0.2.2_amd64.deb', 'Debian install commands copied!')"
               class="absolute top-3 right-3 p-2 rounded-xl bg-cyber-card border border-white/[0.1] text-cyber-muted hover:text-white transition-colors"
               title="Copy commands"
             >
               <Check v-if="copiedSnippet" class="w-4 h-4 text-cyber-mint" />
               <Copy v-else class="w-4 h-4" />
             </button>
-            <div class="text-cyber-muted"># 1. Download v0.2.1 Debian package</div>
-            <div class="text-cyber-mint">wget https://github.com/gagan-gv/open-notch/releases/download/v0.2.1/open-notch_0.2.1_amd64.deb</div>
+            <div class="text-cyber-muted"># 1. Download v0.2.2 Debian package</div>
+            <div class="text-cyber-mint">wget https://github.com/gagan-gv/open-notch/releases/download/v0.2.2/open-notch_0.2.2_amd64.deb</div>
             <div class="text-cyber-muted pt-2"># 2. Install package</div>
-            <div class="text-cyber-bright">sudo apt install ./open-notch_0.2.1_amd64.deb</div>
+            <div class="text-cyber-bright">sudo apt install ./open-notch_0.2.2_amd64.deb</div>
           </div>
         </div>
 
